@@ -30,5 +30,9 @@
 หลังเหตุการณ์ Cloudflare ได้หยุดการสร้างและเผยแพร่ Feature File ที่ผิดพลาด และนำไฟล์เวอร์ชันก่อนหน้าที่ถูกต้องกลับมาใช้ นอกจากนี้ยังระบุแนวทางป้องกันในอนาคต ได้แก่ ปรับปรุงการตรวจสอบไฟล์ Configuration ที่สร้างจากระบบภายใน เพิ่ม Global Kill Switch ป้องกัน Core Dump และ Error Reports ใช้ทรัพยากรระบบมากเกินไป และตรวจสอบ Failure Modes ของทุกโมดูลใน Core Proxy
 
 
+** แหล่งอ้างอิง:** Cloudflare. (2025, November 18)BrodkinJ. (2025, November 19)The Guardian. (2025, November 18)
+
+
+
 
 
