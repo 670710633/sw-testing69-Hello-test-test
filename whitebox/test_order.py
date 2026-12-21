@@ -7,6 +7,7 @@ def test_good_credit_sufficient_stock():
 
 def test_good_credit_insufficient_stock():
     assert determine_order("Good", "No", "Insufficient") == "Wait"
-    
+
+
 def test_bad_credit_star_client_sufficient_stock():
     assert determine_order("Bad", "Yes", "Sufficient") == "Accept"
